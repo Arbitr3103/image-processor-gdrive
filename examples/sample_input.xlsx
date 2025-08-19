@@ -1,0 +1,39 @@
+import pandas as pd
+from pathlib import Path
+
+# Создаем пример данных
+sample_data = {
+    'name': [
+        'Товар 1',
+        'Товар 2', 
+        'Товар 3',
+        'Товар 4',
+        'Товар 5'
+    ],
+    'image_url': [
+        'https://example.com/image1.jpg',
+        'https://example.com/image2.png',
+        'https://example.com/image3.jpeg',
+        'https://example.com/image4.jpg',
+        'https://example.com/image5.png'
+    ],
+    'description': [
+        'Описание товара 1',
+        'Описание товара 2',
+        'Описание товара 3', 
+        'Описание товара 4',
+        'Описание товара 5'
+    ]
+}
+
+# Создаем DataFrame
+df = pd.DataFrame(sample_data)
+
+# Сохраняем в Excel файл
+output_path = Path('/Users/vladimirbragin/CascadeProjects/image-processor-gdrive/examples/sample_input.xlsx')
+output_path.parent.mkdir(exist_ok=True)
+
+with pd.ExcelWriter(output_path, engine='openpyxl') as writer:
+    df.to_excel(writer, index=False, sheet_name='Товары')
+
+print(f"Пример файла создан: {output_path}")

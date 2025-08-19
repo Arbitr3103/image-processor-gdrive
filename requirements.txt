@@ -1,0 +1,28 @@
+# Основные зависимости для обработки изображений
+Pillow==10.0.0
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# Работа с Excel файлами
+openpyxl==3.1.2
+pandas==2.0.3
+
+# Google Drive API
+google-api-python-client==2.95.0
+google-auth-httplib2==0.1.0
+google-auth-oauthlib==1.0.0
+google-auth==2.22.0
+
+# HTTP запросы для загрузки изображений
+requests==2.31.0
+urllib3==2.0.4
+
+# Прогресс-бары и логирование
+tqdm==4.66.1
+colorlog==6.7.0
+
+# Обработка путей и файлов
+pathlib2==2.3.7
+
+# Работа с .env файлами
+python-dotenv==1.0.0
